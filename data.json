@@ -17,7 +17,23 @@
       "name": "Suren Bichakhchyan",
       "github": "b1gSur",
       "joined": "December 2026"
-    }, 
+    },
+    {
+      "name": "Gagik Petrosyan",
+      "github": "9ag0",
+      "joined": "Dec 2026"
+    },
+    {
+      "name": "Valerii Sofian",
+      "github": "tsproggg",
+      "joined": "Dec 2026"
+    },
+    {
+      "name": "David Babaian",
+      "github": "mindfogg",
+      "joined": "Dec 2026"
+    }
+    
   ],
   "issues": [
     {
@@ -36,6 +52,7 @@
     { "name": "Elasticsearch", "url": "https://github.com/elastic/elasticsearch" },
     { "name": "OpenSearch", "url": "https://github.com/opensearch-project/opensearch" },
     { "name": "Spring Framework", "url": "https://github.com/spring-projects/spring-framework" },
-    { "name": "Jenkins", "url": "https://github.com/jenkinsci/jenkins" }
+    { "name": "Jenkins", "url": "https://github.com/jenkinsci/jenkins" },
+    { "name": "Linux", "url": "https://github.com/torvalds/linux" }
   ]
 }
