@@ -24,7 +24,7 @@ Total members over time:
 |---|---|
 | Issues triaged | 1 |
 | Active members | 3 |
-| Projects covered | NumPy, pandas, Elasticsearch, OpenSearch, Spring Framework, Jenkins |
+| Projects covered | NumPy, pandas, Elasticsearch, OpenSearch, Spring Framework, Jenkins, Linux |
 | Started | March 2026 |
 
 ## Members
@@ -64,3 +64,4 @@ Joined: Dec 2026 · Issues triaged: 0
 - [OpenSearch](https://github.com/opensearch-project/opensearch)
 - [Spring Framework](https://github.com/spring-projects/spring-framework)
 - [Jenkins](https://github.com/jenkinsci/jenkins)
+- [Linux](https://github.com/torvalds/linux)
