@@ -1,4 +1,4 @@
-# Open Source Triage Initiative
+# AUA Open-Source Club | Open Source Triage Initiative
 
 A student-led program at the American University of Armenia contributing to open source software by triaging issues in [NumPy](https://github.com/numpy/numpy), [pandas](https://github.com/pandas-dev/pandas), [Elasticsearch](https://github.com/elastic/elasticsearch), [OpenSearch](https://github.com/opensearch-project/opensearch), [Spring Framework](https://github.com/spring-projects/spring-framework), and [Jenkins](https://github.com/jenkinsci/jenkins).
 
